@@ -540,7 +540,7 @@
    "descargas": 575,
    "horas": 156.9,
    "hApp": 41.4,
-   "hWeb": 115.5,
+   "hWeb": 115.4,
    "hMasiva": 22.1
   },
   "2026-10-06": {
@@ -697,7 +697,7 @@
   "2026-10-11": {
    "descargas": 761,
    "horas": 221.7,
-   "hApp": 47.1,
+   "hApp": 47,
    "hWeb": 174.4,
    "hMasiva": 44
   },
@@ -759,7 +759,7 @@
   },
   "2026-10-20": {
    "descargas": 907,
-   "horas": 261.2,
+   "horas": 261.1,
    "hApp": 105,
    "hWeb": 156.1,
    "hMasiva": 129.2
@@ -769,14 +769,14 @@
    "horas": 168,
    "hApp": 54.5,
    "hWeb": 113.2,
-   "hMasiva": 184.1
+   "hMasiva": 184
   },
   "2026-10-22": {
    "descargas": 762,
    "horas": 195.7,
    "hApp": 86.2,
    "hWeb": 109.2,
-   "hMasiva": 77.7
+   "hMasiva": 77.6
   },
   "2026-10-23": {
    "descargas": 380,
@@ -790,7 +790,7 @@
    "horas": 19.5,
    "hApp": 13.5,
    "hWeb": 6.1,
-   "hMasiva": 21.7
+   "hMasiva": 21.6
   },
   "2026-10-25": {
    "descargas": 444,
@@ -860,7 +860,7 @@
    "horas": 249.1,
    "hApp": 53.3,
    "hWeb": 195.9,
-   "hMasiva": 597
+   "hMasiva": 596.9
   },
   "2026-11-04": {
    "descargas": 557,
@@ -874,21 +874,21 @@
    "horas": 249.1,
    "hApp": 28,
    "hWeb": 221,
-   "hMasiva": 90.3
+   "hMasiva": 90.1
   },
   "2026-11-06": {
    "descargas": 867,
    "horas": 242.4,
    "hApp": 40.3,
    "hWeb": 201.8,
-   "hMasiva": 159.9
+   "hMasiva": 159.8
   },
   "2026-11-07": {
    "descargas": 687,
    "horas": 213.2,
    "hApp": 7.7,
    "hWeb": 205.5,
-   "hMasiva": 148.6
+   "hMasiva": 148.3
   },
   "2026-11-08": {
    "descargas": 899,
@@ -1036,6 +1036,13 @@
    "hApp": 66.8,
    "hWeb": 205.3,
    "hMasiva": 23
+  },
+  "2026-11-29": {
+   "descargas": 903,
+   "horas": 262.8,
+   "hApp": 51.6,
+   "hWeb": 211.4,
+   "hMasiva": 0
   }
  },
  "_diasShow": {
@@ -1310,6 +1317,10 @@
    ],
    "2026-11-28": [
     1,
+    0
+   ],
+   "2026-11-29": [
+    2,
     0
    ]
   },
@@ -2353,6 +2364,10 @@
    "2026-11-28": [
     4,
     0.2
+   ],
+   "2026-11-29": [
+    1,
+    0.1
    ]
   },
   "isaaccredi": {
@@ -2880,7 +2895,7 @@
    ],
    "2026-10-20": [
     66,
-    17.8
+    17.7
    ],
    "2026-10-21": [
     19,
@@ -3037,6 +3052,10 @@
    "2026-11-28": [
     9,
     2.1
+   ],
+   "2026-11-29": [
+    55,
+    12.6
    ]
   },
   "musayof": {
@@ -3291,6 +3310,10 @@
    "2026-11-28": [
     2,
     0.3
+   ],
+   "2026-11-29": [
+    4,
+    0.5
    ]
   },
   "peretz": {
@@ -3449,6 +3472,10 @@
    "2026-11-28": [
     19,
     5.9
+   ],
+   "2026-11-29": [
+    13,
+    5.8
    ]
   },
   "podcast": {
@@ -3635,6 +3662,10 @@
    "2026-11-23": [
     1,
     0.1
+   ],
+   "2026-11-29": [
+    4,
+    0.6
    ]
   },
   "ravasherweiss": {
@@ -4177,6 +4208,10 @@
    "2026-11-28": [
     30,
     6.7
+   ],
+   "2026-11-29": [
+    91,
+    23.1
    ]
   },
   "ravmeir": {
@@ -4719,6 +4754,10 @@
    "2026-11-28": [
     24,
     8.6
+   ],
+   "2026-11-29": [
+    45,
+    14.7
    ]
   },
   "ravmutzafi": {
@@ -5275,6 +5314,10 @@
    "2026-11-28": [
     7,
     1.8
+   ],
+   "2026-11-29": [
+    3,
+    1
    ]
   },
   "ravyitzchakyosef": {
@@ -5397,6 +5440,10 @@
    "2026-11-28": [
     4,
     2
+   ],
+   "2026-11-29": [
+    3,
+    0.8
    ]
   },
   "shaked": {
@@ -5831,6 +5878,10 @@
    "2026-11-28": [
     3,
     1
+   ],
+   "2026-11-29": [
+    33,
+    7.2
    ]
   },
   "tefila": {
@@ -6338,6 +6389,10 @@
    ],
    "2026-11-28": [
     4,
+    0.2
+   ],
+   "2026-11-29": [
+    5,
     0.2
    ]
   },
@@ -6881,6 +6936,10 @@
    "2026-11-28": [
     607,
     195.4
+   ],
+   "2026-11-29": [
+    569,
+    183.4
    ]
   },
   "yalkutyosef": {
@@ -7389,6 +7448,10 @@
    "2026-11-28": [
     7,
     1.3
+   ],
+   "2026-11-29": [
+    51,
+    5
    ]
   },
   "kavas": {
@@ -7437,6 +7500,10 @@
     0.2
    ],
    "2026-11-27": [
+    1,
+    0
+   ],
+   "2026-11-29": [
     1,
     0
    ]
@@ -7581,6 +7648,10 @@
    "2026-11-27": [
     2,
     0
+   ],
+   "2026-11-29": [
+    7,
+    0.1
    ]
   },
   "nacach": {
@@ -7785,6 +7856,10 @@
    "2026-11-28": [
     1,
     0.4
+   ],
+   "2026-11-29": [
+    5,
+    2
    ]
   },
   "grillak": {
@@ -7806,7 +7881,12 @@
    ]
   },
   "taamim": {},
-  "glazer": {}
+  "glazer": {
+   "2026-11-29": [
+    11,
+    5.7
+   ]
+  }
  },
  "2026-10-09": {
   "dls30": 17904,
@@ -17168,6 +17248,206 @@
     "horas30": 51,
     "dlsAll": 97,
     "horasAll": 6
+   }
+  }
+ },
+ "2026-11-30": {
+  "dls30": 23563,
+  "horas30": 6735,
+  "dlsAll": 1667,
+  "horasAll": 379,
+  "shows": {
+   "abergel": {
+    "dls30": 81,
+    "horas30": 11,
+    "dlsAll": 10,
+    "horasAll": 0
+   },
+   "abuhatzeira": {
+    "dls30": 193,
+    "horas30": 21,
+    "dlsAll": 29,
+    "horasAll": 2
+   },
+   "ahavatjesed": {
+    "dls30": 0,
+    "horas30": 0,
+    "dlsAll": 0,
+    "horasAll": 0
+   },
+   "bensoussan": {
+    "dls30": 21,
+    "horas30": 8,
+    "dlsAll": 12,
+    "horasAll": 4
+   },
+   "chazaq": {
+    "dls30": 43,
+    "horas30": 14,
+    "dlsAll": 25,
+    "horasAll": 6
+   },
+   "credi": {
+    "dls30": 16,
+    "horas30": 0,
+    "dlsAll": 13,
+    "horasAll": 0
+   },
+   "efshar": {
+    "dls30": 93,
+    "horas30": 16,
+    "dlsAll": 30,
+    "horasAll": 5
+   },
+   "glazer": {
+    "dls30": 11,
+    "horas30": 6,
+    "dlsAll": 8,
+    "horasAll": 4
+   },
+   "grillak": {
+    "dls30": 3,
+    "horas30": 0,
+    "dlsAll": 0,
+    "horasAll": 0
+   },
+   "hilu": {
+    "dls30": 76,
+    "horas30": 4,
+    "dlsAll": 58,
+    "horasAll": 3
+   },
+   "isaaccredi": {
+    "dls30": 102,
+    "horas30": 4,
+    "dlsAll": 9,
+    "horasAll": 0
+   },
+   "kavas": {
+    "dls30": 20,
+    "horas30": 2,
+    "dlsAll": 5,
+    "horasAll": 0
+   },
+   "meital": {
+    "dls30": 61,
+    "horas30": 25,
+    "dlsAll": 43,
+    "horasAll": 17
+   },
+   "musar": {
+    "dls30": 961,
+    "horas30": 226,
+    "dlsAll": 52,
+    "horasAll": 12
+   },
+   "musayof": {
+    "dls30": 2,
+    "horas30": 1,
+    "dlsAll": 8,
+    "horasAll": 2
+   },
+   "nacach": {
+    "dls30": 37,
+    "horas30": 6,
+    "dlsAll": 29,
+    "horasAll": 3
+   },
+   "ofirmalka": {
+    "dls30": 28,
+    "horas30": 7,
+    "dlsAll": 13,
+    "horasAll": 3
+   },
+   "peretz": {
+    "dls30": 95,
+    "horas30": 24,
+    "dlsAll": 15,
+    "horasAll": 8
+   },
+   "podcast": {
+    "dls30": 43,
+    "horas30": 6,
+    "dlsAll": 0,
+    "horasAll": 0
+   },
+   "ravasherweiss": {
+    "dls30": 1770,
+    "horas30": 407,
+    "dlsAll": 346,
+    "horasAll": 83
+   },
+   "ravmeir": {
+    "dls30": 1481,
+    "horas30": 486,
+    "dlsAll": 442,
+    "horasAll": 157
+   },
+   "ravmutzafi": {
+    "dls30": 64,
+    "horas30": 18,
+    "dlsAll": 20,
+    "horasAll": 6
+   },
+   "ravshmueli": {
+    "dls30": 116,
+    "horas30": 28,
+    "dlsAll": 11,
+    "horasAll": 1
+   },
+   "ravyitzchakyosef": {
+    "dls30": 46,
+    "horas30": 20,
+    "dlsAll": 21,
+    "horasAll": 10
+   },
+   "shaked": {
+    "dls30": 497,
+    "horas30": 132,
+    "dlsAll": 66,
+    "horasAll": 14
+   },
+   "taamim": {
+    "dls30": 0,
+    "horas30": 0,
+    "dlsAll": 0,
+    "horasAll": 0
+   },
+   "tawil": {
+    "dls30": 252,
+    "horas30": 4,
+    "dlsAll": 43,
+    "horasAll": 1
+   },
+   "tefila": {
+    "dls30": 135,
+    "horas30": 10,
+    "dlsAll": 12,
+    "horasAll": 1
+   },
+   "torahanytime": {
+    "dls30": 601,
+    "horas30": 34,
+    "dlsAll": 150,
+    "horasAll": 6
+   },
+   "yakobov": {
+    "dls30": 16034,
+    "horas30": 5160,
+    "dlsAll": 88,
+    "horasAll": 21
+   },
+   "yalkutyosef": {
+    "dls30": 0,
+    "horas30": 0,
+    "dlsAll": 0,
+    "horasAll": 0
+   },
+   "yechavedaat": {
+    "dls30": 681,
+    "horas30": 55,
+    "dlsAll": 109,
+    "horasAll": 10
    }
   }
  }
