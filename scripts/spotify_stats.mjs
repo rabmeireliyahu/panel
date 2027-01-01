@@ -48,6 +48,8 @@ const diaMs = 86400000;
 // show de Spotify → repo del panel (mismo mapa que SPOTIFY_MAP en index.html).
 // Los shows de tu cuenta que no esten aqui se emparejan por nombre con los feeds.
 const SPOTIFY_IDS = {
+  "1Rq36ziGDgc0RKhmyX5jKc": "torahclasses",
+  "6wmoIQfiGSIOQfgztdvNJE": "clasesmexico",
   "79x4PVsbPAnLZ0mUr1Oa5j": "ravmeir",
   "6iRarANnjovh39suhYLemM": "musar",
   "5cSJFLJ1IvapcH5L9i4CSU": "yechavedaat",
