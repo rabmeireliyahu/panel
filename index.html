@@ -357,7 +357,9 @@ const SPOTIFY_STATS = {
   "abergel":          { plays: 2856,   plays30: 700,   seguidores: 52,   horas30: 207,  horasAll: 694 },
   "ravshmueli":       { plays: 2302,   plays30: 383,   seguidores: 45,   horas30: 89,   horasAll: 539 },
   "torahanytime":     { plays: 356,    plays30: 306,   seguidores: 17,   horas30: 21,   horasAll: 24 },
-  "peretz":           { plays: 62,     plays30: 62,    seguidores: 6,    horas30: 19,   horasAll: 19 }
+  "peretz":           { plays: 62,     plays30: 62,    seguidores: 6,    horas30: 19,   horasAll: 19 },
+  // Clases de Torah Mexico: historial completo de Spotify for Creators al 31/12/2026 (CSV guardados en C:\OTZAR\clasesmexico\estadisticas_anchor)
+  "clasesmexico":     { plays: 850200, plays30: 12510, seguidores: 0, horas30: 4040, horasAll: 225100 }
 };
 const HIST_SPOTIFY = new Proxy({}, { get:(_,k)=> (SPOTIFY_STATS[k]?.plays)||0 });
 // ── stats_spotify.json: lo publica el robot de Spotify for Creators cada noche ──
@@ -434,6 +436,7 @@ const DRIVE_MAP = {
 // Link del show en Spotify (pagina publica del podcast). Cuando lo tengas, pegalo aqui.
 // Si esta vacio, se usa una busqueda de Spotify con el nombre del rav.
 const SPOTIFY_MAP = {
+  "clasesmexico":     "https://open.spotify.com/show/6wmoIQfiGSIOQfgztdvNJE",
   // --- red original ---
   "ravmeir":          "https://open.spotify.com/show/79x4PVsbPAnLZ0mUr1Oa5j",
   "musar":            "https://open.spotify.com/show/6iRarANnjovh39suhYLemM",
